@@ -1,0 +1,7 @@
+# Byte-oriented ignores for common OS and Python files
+__pycache__/
+*.py[cod]
+.env
+.env.local
+.DS_Store
+node_modules/

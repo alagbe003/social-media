@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Chirp — Social Template</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">Chirp</div>
+    <nav class="nav">
+      <button id="new-post-btn" class="btn">New Post</button>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="profile">
+        <div class="avatar">A</div>
+        <div>
+          <div class="name">Demo User</div>
+          <div class="handle">@demo</div>
+        </div>
+      </div>
+      <ul class="menu">
+        <li class="active">Home</li>
+        <li>Explore</li>
+        <li>Notifications</li>
+      </ul>
+    </aside>
+
+    <main class="main">
+      <section class="compose" id="compose" aria-hidden="true">
+        <textarea id="compose-text" placeholder="What's happening?" maxlength="280"></textarea>
+        <div class="compose-actions">
+          <span id="char-count">280</span>
+          <button id="post-btn" class="btn primary">Post</button>
+          <button id="cancel-btn" class="btn">Cancel</button>
+        </div>
+      </section>
+
+      <section class="feed" id="feed" aria-live="polite">
+        <!-- Posts will be rendered here -->
+      </section>
+    </main>
+
+    <aside class="trends">
+      <div class="card">
+        <h4>Trends</h4>
+        <ol>
+          <li>#Frontend</li>
+          <li>#Design</li>
+          <li>#OpenSource</li>
+        </ol>
+      </div>
+    </aside>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
